@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Cyber Surfer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="logo-container">
+            <span class="logo-text">FABRICON</span>
+        </div>
+
+        <div id="ui-layer">
+            <div id="score-board">SCORE: <span id="score">0</span></div>
+            <div id="level-board">LEVEL: <span id="level">1</span></div>
+            <div id="high-score-board">HI-SCORE: <span id="high-score">0</span></div>
+        </div>
+        
+        <div id="start-screen" class="screen">
+            <h1>CYBER SURFER</h1>
+            <p>PRESS SPACE TO START</p>
+            <p class="controls">A / D or ◄ / ► to Switch Lanes<br>W or ▲ to Jump | S or ▼ to Duck</p>
+        </div>
+
+        <div id="game-over-screen" class="screen hidden">
+            <h1>GAME OVER</h1>
+            <p>FINAL SCORE: <span id="final-score">0</span></p>
+            <p>LEVEL REACHED: <span id="final-level">1</span></p>
+            <p>PRESS SPACE TO RESTART</p>
+        </div>
+
+        <div class="lane" id="lane-0"></div>
+        <div class="lane" id="lane-1"></div>
+        <div class="lane" id="lane-2"></div>
+
+        <div id="player" class="lane-1">
+            <div id="player-sprite"></div>
+        </div>
+
+        <div id="obstacles"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
